@@ -1,0 +1,1 @@
+* Pure Python Configuration - https://github.com/OlofHarrysson/anyfig
